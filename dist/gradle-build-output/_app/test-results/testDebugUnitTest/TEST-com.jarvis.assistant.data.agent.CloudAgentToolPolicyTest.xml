@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.assistant.data.agent.CloudAgentToolPolicyTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-10T16:24:49" hostname="SHAM" time="0.009">
+  <properties/>
+  <testcase name="tool requests are bound to task session and bounded expiry" classname="com.jarvis.assistant.data.agent.CloudAgentToolPolicyTest" time="0.008"/>
+  <testcase name="unregistered tools and mismatched permissions are rejected" classname="com.jarvis.assistant.data.agent.CloudAgentToolPolicyTest" time="0.001"/>
+  <testcase name="authorized request comparison includes the complete permission envelope" classname="com.jarvis.assistant.data.agent.CloudAgentToolPolicyTest" time="0.0"/>
+  <testcase name="device context must be a read-only request with no parameters" classname="com.jarvis.assistant.data.agent.CloudAgentToolPolicyTest" time="0.0"/>
+  <testcase name="brightness proposals are restricted to bounded integral percentages" classname="com.jarvis.assistant.data.agent.CloudAgentToolPolicyTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

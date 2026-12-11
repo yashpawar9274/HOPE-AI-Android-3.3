@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.assistant.meeting.MeetingModeLogicTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-10T16:24:49" hostname="SHAM" time="0.007">
+  <properties/>
+  <testcase name="ownerInstructionsAreCleanedAndCapped" classname="com.jarvis.assistant.meeting.MeetingModeLogicTest" time="0.002"/>
+  <testcase name="ordinaryCallsAreScreenedButStarredAndRepeatedCallsRing" classname="com.jarvis.assistant.meeting.MeetingModeLogicTest" time="0.001"/>
+  <testcase name="sameCallerIsRecognisedAcrossNumberFormats" classname="com.jarvis.assistant.meeting.MeetingModeLogicTest" time="0.0"/>
+  <testcase name="fallbackSmsStillIntroducesHope" classname="com.jarvis.assistant.meeting.MeetingModeLogicTest" time="0.001"/>
+  <testcase name="repeatWindowIsFiveMinutes" classname="com.jarvis.assistant.meeting.MeetingModeLogicTest" time="0.001"/>
+  <testcase name="smsPromptCarriesIdentitySituationAndOwnerInstructions" classname="com.jarvis.assistant.meeting.MeetingModeLogicTest" time="0.001"/>
+  <testcase name="modeExpiresAtTheChosenTime" classname="com.jarvis.assistant.meeting.MeetingModeLogicTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

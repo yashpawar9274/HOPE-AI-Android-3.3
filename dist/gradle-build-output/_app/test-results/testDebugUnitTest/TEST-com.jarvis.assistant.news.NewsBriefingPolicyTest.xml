@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.assistant.news.NewsBriefingPolicyTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-10T16:24:49" hostname="SHAM" time="0.027">
+  <properties/>
+  <testcase name="spokenBriefingAlwaysIncludesAllThreeVerifiedHeadlinesAndGeneratedSummary" classname="com.jarvis.assistant.news.NewsBriefingPolicyTest" time="0.024"/>
+  <testcase name="personaGreetingsPreserveIdentityAndUltronNeverUsesHope" classname="com.jarvis.assistant.news.NewsBriefingPolicyTest" time="0.001"/>
+  <testcase name="timeBasedGreetingsFollowIndiaRules" classname="com.jarvis.assistant.news.NewsBriefingPolicyTest" time="0.001"/>
+  <testcase name="incompleteAndInvalidBriefingsAreRejected" classname="com.jarvis.assistant.news.NewsBriefingPolicyTest" time="0.0"/>
+  <testcase name="duplicateHeadlinesAreRemovedAndExactlyThreeRemain" classname="com.jarvis.assistant.news.NewsBriefingPolicyTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

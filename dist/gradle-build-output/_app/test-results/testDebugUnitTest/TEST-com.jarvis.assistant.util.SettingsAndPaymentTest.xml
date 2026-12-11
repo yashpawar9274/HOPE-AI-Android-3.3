@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.assistant.util.SettingsAndPaymentTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-10T16:24:51" hostname="SHAM" time="0.032">
+  <properties/>
+  <testcase name="upiPaymentIsOnlyPreparedAfterOwnerConfirmation" classname="com.jarvis.assistant.util.SettingsAndPaymentTest" time="0.017"/>
+  <testcase name="settingsScreensAreFoundByNaturalNames" classname="com.jarvis.assistant.util.SettingsAndPaymentTest" time="0.01"/>
+  <testcase name="valuesAreParsedSafely" classname="com.jarvis.assistant.util.SettingsAndPaymentTest" time="0.0"/>
+  <testcase name="payeeAndNoteCannotInjectExtraUpiFields" classname="com.jarvis.assistant.util.SettingsAndPaymentTest" time="0.001"/>
+  <testcase name="badPaymentsAreRefused" classname="com.jarvis.assistant.util.SettingsAndPaymentTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

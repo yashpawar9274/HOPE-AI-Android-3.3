@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.assistant.license.LicenseCoreTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-10T16:24:49" hostname="SHAM" time="0.618">
+  <properties/>
+  <testcase name="demoJwtCannotOutliveServerLicenseExpiry" classname="com.jarvis.assistant.license.LicenseCoreTest" time="0.002"/>
+  <testcase name="backendExpiryIsParsedAsUtcEpochMilliseconds" classname="com.jarvis.assistant.license.LicenseCoreTest" time="0.001"/>
+  <testcase name="miniJsonParsesServerResponsesAndRejectsGarbage" classname="com.jarvis.assistant.license.LicenseCoreTest" time="0.002"/>
+  <testcase name="offlinePolicyChecksUserDeviceExpiryAndClock" classname="com.jarvis.assistant.license.LicenseCoreTest" time="0.141"/>
+  <testcase name="forgedOrTamperedTokensAreRejected" classname="com.jarvis.assistant.license.LicenseCoreTest" time="0.011"/>
+  <testcase name="manySignaturesVerify" classname="com.jarvis.assistant.license.LicenseCoreTest" time="0.45"/>
+  <testcase name="jwksFormatsAreAccepted" classname="com.jarvis.assistant.license.LicenseCoreTest" time="0.002"/>
+  <testcase name="validTokenVerifiesAndExposesClaims" classname="com.jarvis.assistant.license.LicenseCoreTest" time="0.003"/>
+  <testcase name="licenceKeysAreFormattedAndValidated" classname="com.jarvis.assistant.license.LicenseCoreTest" time="0.003"/>
+  <testcase name="demoExpiryResponsesAreRecognizedForHttp200AndHttp403" classname="com.jarvis.assistant.license.LicenseCoreTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

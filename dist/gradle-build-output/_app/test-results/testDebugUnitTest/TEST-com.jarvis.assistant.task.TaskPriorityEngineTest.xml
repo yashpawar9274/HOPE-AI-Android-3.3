@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.assistant.task.TaskPriorityEngineTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-10T16:24:50" hostname="SHAM" time="0.012">
+  <properties/>
+  <testcase name="dailyPlanAvoidsBusyIntervalsAndReportsTasksThatDoNotFit" classname="com.jarvis.assistant.task.TaskPriorityEngineTest" time="0.007"/>
+  <testcase name="dependencyBlockersAreExplainedAndNotRankedAheadOfReadyTasks" classname="com.jarvis.assistant.task.TaskPriorityEngineTest" time="0.002"/>
+  <testcase name="deadlineAndSavedPriorityAffectRankingWithoutChangingTaskPriority" classname="com.jarvis.assistant.task.TaskPriorityEngineTest" time="0.0"/>
+  <testcase name="dailyPlanDetectsOverlappingScheduledTasksWithoutEstimatedDurations" classname="com.jarvis.assistant.task.TaskPriorityEngineTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

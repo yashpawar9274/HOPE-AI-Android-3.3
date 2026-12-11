@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.assistant.voice.VoiceConversationCoordinatorTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-10T16:24:51" hostname="SHAM" time="0.01">
+  <properties/>
+  <testcase name="oneWakeActivationClaimsExactlyOneGreeting" classname="com.jarvis.assistant.voice.VoiceConversationCoordinatorTest" time="0.002"/>
+  <testcase name="interruptionTransitionsFromSpeakingBackToListening" classname="com.jarvis.assistant.voice.VoiceConversationCoordinatorTest" time="0.001"/>
+  <testcase name="greetingIsClaimedOnlyForActivationNotForLaterTurnsOrReconnects" classname="com.jarvis.assistant.voice.VoiceConversationCoordinatorTest" time="0.001"/>
+  <testcase name="cumulativePartialAndFinalTranscriptsDoNotDuplicateText" classname="com.jarvis.assistant.voice.VoiceConversationCoordinatorTest" time="0.0"/>
+  <testcase name="transcriptChunksMergeOverlappingBoundaries" classname="com.jarvis.assistant.voice.VoiceConversationCoordinatorTest" time="0.001"/>
+  <testcase name="aNewActivationWorksAfterReturningToStandby" classname="com.jarvis.assistant.voice.VoiceConversationCoordinatorTest" time="0.001"/>
+  <testcase name="staleActivationCannotChangeTheNewSessionState" classname="com.jarvis.assistant.voice.VoiceConversationCoordinatorTest" time="0.0"/>
+  <testcase name="conversationPolicySupportsEnglishHindiAndHinglish" classname="com.jarvis.assistant.voice.VoiceConversationCoordinatorTest" time="0.002"/>
+  <testcase name="duplicateWakeCallbacksAreIgnoredUntilLifecycleResets" classname="com.jarvis.assistant.voice.VoiceConversationCoordinatorTest" time="0.0"/>
+  <testcase name="liveAudioAndStandaloneGeminiTtsUseMutuallyExclusiveOutputPaths" classname="com.jarvis.assistant.voice.VoiceConversationCoordinatorTest" time="0.001"/>
+  <testcase name="transcriptAccumulatorMergesHindiAndHinglishRevisionsWithoutDuplicates" classname="com.jarvis.assistant.voice.VoiceConversationCoordinatorTest" time="0.0"/>
+  <testcase name="wakeGreetingUsesTheCurrentlyActivePersonaIdentity" classname="com.jarvis.assistant.voice.VoiceConversationCoordinatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

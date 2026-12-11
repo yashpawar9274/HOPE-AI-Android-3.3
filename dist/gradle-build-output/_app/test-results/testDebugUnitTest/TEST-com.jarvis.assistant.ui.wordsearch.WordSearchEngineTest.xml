@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.assistant.ui.wordsearch.WordSearchEngineTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-10T16:24:50" hostname="SHAM" time="0.026">
+  <properties/>
+  <testcase name="selection_rejectsDuplicateCells" classname="com.jarvis.assistant.ui.wordsearch.WordSearchEngineTest" time="0.013"/>
+  <testcase name="generatedPuzzle_containsAllTargetWords" classname="com.jarvis.assistant.ui.wordsearch.WordSearchEngineTest" time="0.01"/>
+  <testcase name="generatePuzzle_hasCorrectGridDimensions" classname="com.jarvis.assistant.ui.wordsearch.WordSearchEngineTest" time="0.002"/>
+  <testcase name="selection_acceptsStraightWordMatches" classname="com.jarvis.assistant.ui.wordsearch.WordSearchEngineTest" time="0.001"/>
+  <testcase name="selection_rejectsInvalidOrNonStraightPath" classname="com.jarvis.assistant.ui.wordsearch.WordSearchEngineTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-12-10T16:24:49" hostname="SHAM" time="0.025">
+  <properties/>
+  <testcase name="quietHoursHandleDayAndOvernightRangesWithExclusiveEnd" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.001"/>
+  <testcase name="separateNotificationKeysRemainSeparateInboxEntries" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.002"/>
+  <testcase name="explicitWhatsappAutoReplyCommandsAreRecognized" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.002"/>
+  <testcase name="disabledRulesAndSenderFiltersDoNotMatch" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.008"/>
+  <testcase name="chatIdentityIsCaseInsensitiveAndPackageScoped" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.002"/>
+  <testcase name="enabledAppsIncludeAllConversationsExceptExplicitExclusions" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.001"/>
+  <testcase name="messagingStyleTextFallsBackToLatestIncomingMessage" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.0"/>
+  <testcase name="notificationUpdatesPreserveReadStateOnlyForUnchangedContent" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.001"/>
+  <testcase name="ordinaryWhatsappMessagesDoNotTriggerAutoReplyControl" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.0"/>
+  <testcase name="onlyAnExplicitAuthorizedReplyRuleCanPermitAutomaticSending" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.001"/>
+  <testcase name="credentialsAndPaymentContentAreFiltered" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.002"/>
+  <testcase name="templatesReplaceSupportedPlaceholdersAndRespectMaximumLength" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.002"/>
+  <testcase name="onlySupportedMessagingPackagesAreAccepted" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.0"/>
+  <testcase name="notificationPrivacyOverridesMessageContentOptIn" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.001"/>
+  <testcase name="notificationRulesMatchFiltersAndSortByPriority" classname="com.jarvis.assistant.autoreply.AutoReplyPolicyTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

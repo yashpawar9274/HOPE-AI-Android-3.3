@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hope_auth_bg_bottom">#2A1B6B</color>
+    <color name="hope_auth_bg_top">#0B1026</color>
+    <color name="hope_auth_cyan">#69E8FF</color>
+    <color name="hope_auth_error">#FF6B7A</color>
+    <color name="hope_auth_error_background">#331B2938</color>
+    <color name="hope_auth_error_border">#99FF6B7A</color>
+    <color name="hope_auth_info">#4FE3FF</color>
+    <color name="hope_auth_info_background">#224FE3FF</color>
+    <color name="hope_auth_info_border">#774FE3FF</color>
+    <color name="hope_auth_input_background">#10162F</color>
+    <color name="hope_auth_outline">#4B548F</color>
+    <color name="hope_auth_primary">#7C5CFF</color>
+    <color name="hope_auth_primary_dark">#5B3FE0</color>
+    <color name="hope_auth_surface">#151A3A</color>
+    <color name="hope_auth_surface_variant">#1E2450</color>
+    <color name="hope_auth_text">#EEF0FF</color>
+    <color name="hope_auth_text_muted">#C4CAEB</color>
+    <style name="Theme.Hope.Auth" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/hope_auth_primary</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">@color/hope_auth_primary_dark</item>
+        <item name="colorOnPrimaryContainer">#FFFFFF</item>
+        <item name="colorSecondary">@color/hope_auth_cyan</item>
+        <item name="colorOnSecondary">#06202A</item>
+        <item name="colorSurface">@color/hope_auth_surface</item>
+        <item name="colorOnSurface">@color/hope_auth_text</item>
+        <item name="colorSurfaceVariant">@color/hope_auth_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/hope_auth_text_muted</item>
+        <item name="colorOutline">@color/hope_auth_outline</item>
+        <item name="colorError">@color/hope_auth_error</item>
+        <item name="android:windowBackground">@drawable/bg_hope_auth</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/hope_auth_bg_bottom</item>
+        <item name="android:textColorPrimary">@color/hope_auth_text</item>
+        <item name="android:textColorSecondary">@color/hope_auth_text_muted</item>
+        <item name="android:editTextColor">@color/hope_auth_text</item>
+        <item name="colorControlNormal">@color/hope_auth_text_muted</item>
+        <item name="colorControlActivated">@color/hope_auth_cyan</item>
+        <item name="colorControlHighlight">@color/hope_auth_primary</item>
+        <item name="colorAccent">@color/hope_auth_cyan</item>
+        <item name="android:colorAccent">@color/hope_auth_cyan</item>
+        <item name="android:textColorHighlight">#3369E8FF</item>
+    </style>
+</resources>

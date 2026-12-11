@@ -1,0 +1,1590 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:2:1-404:12
+INJECTED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:2:1-404:12
+INJECTED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:2:1-404:12
+INJECTED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:2:1-404:12
+MERGED from [androidx.databinding:viewbinding:8.7.2] C:\Users\shubh\.gradle\caches\8.9\transforms\98627e5d441ff63fd40c94e443afc6ae\transformed\viewbinding-8.7.2\AndroidManifest.xml:2:1-7:12
+MERGED from [:shared-core] C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\dist\gradle-build-output\_shared-core\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\shubh\.gradle\caches\8.9\transforms\9be8f65c453b4cabceb8c4b3a1995a49\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\shubh\.gradle\caches\8.9\transforms\7f543b931881d2fb3d4949b41f430ae5\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.biometric:biometric:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\cacb60e40df68c79113cbf430c1ee668\transformed\biometric-1.1.0\AndroidManifest.xml:17:1-29:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\shubh\.gradle\caches\8.9\transforms\9afc3ba98f258a00e1c7b77bd31d0278\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\shubh\.gradle\caches\8.9\transforms\3f819f131107c1d9e383065965e6942d\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:17:1-75:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\shubh\.gradle\caches\8.9\transforms\1edd64e594ba75b377fb98b9352d5101\transformed\recyclerview-1.3.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\shubh\.gradle\caches\8.9\transforms\ae9a015d3ba981005c47571be7928a9d\transformed\viewpager2-1.1.0-beta02\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\0a66b11aadcf5d81ebe3e5dc3904add0\transformed\googleid-1.1.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\860fb92c296f3ddeacf1247b369cf27b\transformed\credentials-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\17f5c8aa635e5625d0ec73df2ed6c57c\transformed\play-services-fido-21.0.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\shubh\.gradle\caches\8.9\transforms\ed38e8eaacad832c0558e626e6082149\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c10d773cfa458dcda6a616c7306b7a98\transformed\recaptcha-18.5.1\AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\b563e59aaa4a5def8ff1bc912ba40816\transformed\integrity-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a9b00e25b767963291fd66f9c2d2462e\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:15:1-25:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\173ea29283721469dee09c138c9a3b2c\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\305318790e01671d80a16f58196b9981\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] C:\Users\shubh\.gradle\caches\8.9\transforms\88b785f47919f496304965efade7f9c9\transformed\play-services-auth-base-18.0.10\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ad4a0bcb4d650bc925ea0df39a30a5f7\transformed\play-services-base-18.3.0\AndroidManifest.xml:16:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\08392e5626f6315fc1f9c815bb596b4e\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a886aadd81d2ece333f1ee88d9d1d3ff\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.webkit:webkit:1.12.0] C:\Users\shubh\.gradle\caches\8.9\transforms\da3521426279907cbac89bbad647be58\transformed\webkit-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\16bc5478216a0a50e47a0aac6e09e7f6\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\8eab60ebbaccd34b94f5506b90d39fd3\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\shubh\.gradle\caches\8.9\transforms\f1b5c28d808ada4cce7b11e1006297a1\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c0594ea19adc882e327e6c919ee42462\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\6a13e7a91f6b7c699e1ae0c05862ba68\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\8c1c03e84fc23590d45246eb1a051584\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.work:work-runtime-ktx:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\38104a15116ac62610a4db6c1d4c95d3\transformed\work-runtime-ktx-2.9.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\shubh\.gradle\caches\8.9\transforms\dad3a58ce9a2f4feb6280a124aab3826\transformed\browser-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\501368240c3794bb6e8f67d0d9a04551\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\bfb80bcb1d90377ce5c8901a80b27353\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\558514c98f33b93d8cf52b49e46ae3b9\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\bd98020d3374b0ddb3c14798c2ff335b\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\shubh\.gradle\caches\8.9\transforms\14908197862aec339014aebbdb00da2c\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\shubh\.gradle\caches\8.9\transforms\342ff11a6faca04256bed9fb6bc84da1\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\8b6242fd8d2a1f4e944d0aeab77082ef\transformed\lifecycle-service-2.8.6\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\e2b3b6c4d5cfe5420b3a3e642f0661b1\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\c172544edc8509796b4b0c0236da24bf\transformed\lifecycle-viewmodel-2.8.6\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\4d5c14a4733210cc6997b7c34f9e4b3c\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\6c86a52427466d602e4f599d86f86ae5\transformed\lifecycle-viewmodel-savedstate-2.8.6\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\adcfc0f84c0bfd498f2b37a27f452477\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\34cd72f2e7cf55e1e717887aafc1afdb\transformed\lifecycle-livedata-core-2.8.6\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\0fa7373e2483b0a8d7a70dc7e58e3912\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\62ae7716b90d53b3f6aa72b033ab9f7c\transformed\lifecycle-livedata-core-ktx-2.8.6\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\f3ef60420b2c5bdc42000cc75c1a14ea\transformed\lifecycle-livedata-2.8.6\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\1bcd4eb91f8ca2466ebc1a66b832f17c\transformed\lifecycle-livedata-ktx-2.8.6\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\f0a147ac952ebf0323bf53a0d89fb0b8\transformed\lifecycle-viewmodel-ktx-2.8.6\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.ai.edge.litertlm:litertlm-android:0.16.1] C:\Users\shubh\.gradle\caches\8.9\transforms\3e5cabd0d60261f7c9af0c8cf2ab8e5b\transformed\litertlm-android-0.16.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\shubh\.gradle\caches\8.9\transforms\4f286e904f17544635299c9318bb885c\transformed\room-runtime\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.8.5] C:\Users\shubh\.gradle\caches\8.9\transforms\ebc943fb7d110875c47ca1863f74f961\transformed\room-ktx-2.8.5\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\shubh\.gradle\caches\8.9\transforms\bbd30c97d8784ccab0f6bed18684111f\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\shubh\.gradle\caches\8.9\transforms\1cc6b435bdcda8bd9b6799890a69f41b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.5.7] C:\Users\shubh\.gradle\caches\8.9\transforms\b0a2fba1498c020c8d619ded0a9d0cc7\transformed\fragment-1.5.7\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\shubh\.gradle\caches\8.9\transforms\8dacc83f1dd243c0f0775d971b9ae064\transformed\activity-1.9.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\shubh\.gradle\caches\8.9\transforms\bc45ba421ff82e0c24e51f0afdbe2027\transformed\activity-ktx-1.9.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\607cc7aedd045c28fa7ff401935c1955\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f95cd52ae72e87224d7338bd2ac98d50\transformed\core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] C:\Users\shubh\.gradle\caches\8.9\transforms\483132d83f6b63ad6243594e3f1670fc\transformed\annotation-experimental-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\shubh\.gradle\caches\8.9\transforms\a0ef8ec0a9c5d704a16cc076d9da0b33\transformed\security-crypto-1.1.0-alpha06\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a50c9cb153bedf78ee6c092ac193acaa\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\82585fc8b83c59ce291e216e4aab3043\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\7caad7447003ab3c6c29c528fadf7ddd\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ba2143e88a47a140d0feff1ce178bf8f\transformed\firebase-components-18.0.0\AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\0342f8f11de4296cd318d0b0a0916610\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\8a0eb3fbebc631d87b1f20714f5465aa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\a0f2392564654e51c930faecacd5b0e6\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\shubh\.gradle\caches\8.9\transforms\1869dc512cc6defdceb41d90384fe636\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\0dff17b843c4adb0ed185b1fd8f36634\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\5f5db5655298b1450d4d7e629c92c659\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\187f75e71a89aa323fa748888b2f4c81\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] C:\Users\shubh\.gradle\caches\8.9\transforms\346a474b0da54227e8de1bef372aa323\transformed\sqlite\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] C:\Users\shubh\.gradle\caches\8.9\transforms\9df29ddc79ac465e04bdcb143ef5fc0b\transformed\sqlite-framework\AndroidManifest.xml:17:1-22:12
+MERGED from [net.java.dev.jna:jna:5.13.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ce2ef775b74e00f3a0c5512e59bf8e03\transformed\jna-5.13.0\AndroidManifest.xml:2:1-8:12
+MERGED from [com.alphacephei:vosk-android:0.3.75] C:\Users\shubh\.gradle\caches\8.9\transforms\9cba57331f518fe7653fc02bd396483c\transformed\vosk-android-0.3.75\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\shubh\.gradle\caches\8.9\transforms\bf323e32c6a8254dbab61c0675b3f0a4\transformed\core-common-2.0.3\AndroidManifest.xml:2:1-21:12
+	package
+		INJECTED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:5:5-71
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:5:22-68
+uses-permission#android.permission.READ_CALENDAR
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:6:5-72
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:6:22-69
+uses-permission#android.permission.WRITE_CALENDAR
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:7:5-73
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:7:22-70
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:8:5-81
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:25:5-81
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:8:22-78
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:9:5-79
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:9:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:10:5-81
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:10:22-78
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:25:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c10d773cfa458dcda6a616c7306b7a98\transformed\recaptcha-18.5.1\AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c10d773cfa458dcda6a616c7306b7a98\transformed\recaptcha-18.5.1\AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:11:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:12:5-79
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c10d773cfa458dcda6a616c7306b7a98\transformed\recaptcha-18.5.1\AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c10d773cfa458dcda6a616c7306b7a98\transformed\recaptcha-18.5.1\AndroidManifest.xml:8:5-79
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:24:5-79
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:24:5-79
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:12:22-76
+uses-permission#android.permission.MODIFY_AUDIO_SETTINGS
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:13:5-80
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:13:22-77
+uses-permission#android.permission.BLUETOOTH
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:14:5-95
+	android:maxSdkVersion
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:14:66-92
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:14:22-65
+uses-permission#android.permission.BLUETOOTH_ADMIN
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:15:5-101
+	android:maxSdkVersion
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:15:72-98
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:15:22-71
+uses-permission#android.permission.BLUETOOTH_CONNECT
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:16:5-76
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:16:22-73
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:17:5-77
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:26:5-77
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:26:5-77
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:17:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MICROPHONE
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:18:5-88
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:18:22-85
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:19:5-92
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:19:22-89
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:20:5-94
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:20:22-91
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:21:5-77
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:21:22-74
+uses-permission#android.permission.USE_FULL_SCREEN_INTENT
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:22:5-81
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:22:22-78
+uses-permission#android.permission.WAKE_LOCK
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:23:5-68
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:23:5-68
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:23:22-65
+uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:24:5-95
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:24:22-92
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:25:5-65
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:25:22-62
+uses-permission#android.permission.VIBRATE
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:26:5-66
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:26:22-63
+uses-permission#android.permission.READ_CONTACTS
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:27:5-72
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:27:22-69
+uses-permission#android.permission.SEND_SMS
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:29:5-67
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:29:22-64
+uses-permission#android.permission.WRITE_CONTACTS
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:30:5-73
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:30:22-70
+uses-permission#android.permission.READ_CALL_LOG
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:31:5-72
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:31:22-69
+uses-permission#android.permission.READ_PHONE_STATE
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:32:5-75
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:32:22-72
+uses-permission#android.permission.WRITE_SETTINGS
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:33:5-109
+	tools:ignore
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:33:71-106
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:33:22-70
+uses-permission#android.permission.CALL_PHONE
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:34:5-69
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:34:22-66
+uses-permission#android.permission.QUERY_ALL_PACKAGES
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:35:5-119
+	tools:ignore
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:35:75-116
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:35:22-74
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:36:5-78
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:36:22-75
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:39:5-76
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:39:22-73
+uses-permission#android.permission.READ_MEDIA_VIDEO
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:40:5-75
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:40:22-72
+uses-permission#android.permission.READ_MEDIA_AUDIO
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:41:5-75
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:41:22-72
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:42:5-107
+	android:maxSdkVersion
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:42:78-104
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:42:22-77
+uses-permission#android.permission.MANAGE_EXTERNAL_STORAGE
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:43:5-111
+	tools:ignore
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:43:80-108
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:43:22-79
+uses-permission#android.permission.ACCESS_BACKGROUND_LOCATION
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:46:5-85
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:46:22-82
+uses-permission#android.permission.FOREGROUND_SERVICE_CAMERA
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:49:5-84
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:49:22-81
+uses-permission#android.permission.FOREGROUND_SERVICE_LOCATION
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:50:5-86
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:50:22-83
+uses-permission#android.permission.WRITE_SECURE_SETTINGS
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:53:5-116
+	tools:ignore
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:53:78-113
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:53:22-77
+uses-feature#android.hardware.camera.flash
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:55:5-91
+	android:required
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:55:64-88
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:55:19-63
+uses-feature#android.hardware.telephony
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:56:5-88
+	android:required
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:56:61-85
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:56:19-60
+application
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:58:5-402:19
+INJECTED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:58:5-402:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\shubh\.gradle\caches\8.9\transforms\9be8f65c453b4cabceb8c4b3a1995a49\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\shubh\.gradle\caches\8.9\transforms\9be8f65c453b4cabceb8c4b3a1995a49\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\shubh\.gradle\caches\8.9\transforms\7f543b931881d2fb3d4949b41f430ae5\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\shubh\.gradle\caches\8.9\transforms\7f543b931881d2fb3d4949b41f430ae5\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:28:5-73:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\17f5c8aa635e5625d0ec73df2ed6c57c\transformed\play-services-fido-21.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\17f5c8aa635e5625d0ec73df2ed6c57c\transformed\play-services-fido-21.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\b563e59aaa4a5def8ff1bc912ba40816\transformed\integrity-1.3.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\b563e59aaa4a5def8ff1bc912ba40816\transformed\integrity-1.3.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a9b00e25b767963291fd66f9c2d2462e\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a9b00e25b767963291fd66f9c2d2462e\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\173ea29283721469dee09c138c9a3b2c\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\173ea29283721469dee09c138c9a3b2c\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\305318790e01671d80a16f58196b9981\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\305318790e01671d80a16f58196b9981\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ad4a0bcb4d650bc925ea0df39a30a5f7\transformed\play-services-base-18.3.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ad4a0bcb4d650bc925ea0df39a30a5f7\transformed\play-services-base-18.3.0\AndroidManifest.xml:19:5-23:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a886aadd81d2ece333f1ee88d9d1d3ff\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a886aadd81d2ece333f1ee88d9d1d3ff\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\adcfc0f84c0bfd498f2b37a27f452477\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\adcfc0f84c0bfd498f2b37a27f452477\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.ai.edge.litertlm:litertlm-android:0.16.1] C:\Users\shubh\.gradle\caches\8.9\transforms\3e5cabd0d60261f7c9af0c8cf2ab8e5b\transformed\litertlm-android-0.16.1\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.ai.edge.litertlm:litertlm-android:0.16.1] C:\Users\shubh\.gradle\caches\8.9\transforms\3e5cabd0d60261f7c9af0c8cf2ab8e5b\transformed\litertlm-android-0.16.1\AndroidManifest.xml:5:5-6:19
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\shubh\.gradle\caches\8.9\transforms\4f286e904f17544635299c9318bb885c\transformed\room-runtime\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\shubh\.gradle\caches\8.9\transforms\4f286e904f17544635299c9318bb885c\transformed\room-runtime\AndroidManifest.xml:23:5-29:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\shubh\.gradle\caches\8.9\transforms\bbd30c97d8784ccab0f6bed18684111f\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\shubh\.gradle\caches\8.9\transforms\bbd30c97d8784ccab0f6bed18684111f\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\shubh\.gradle\caches\8.9\transforms\1cc6b435bdcda8bd9b6799890a69f41b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\shubh\.gradle\caches\8.9\transforms\1cc6b435bdcda8bd9b6799890a69f41b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\8a0eb3fbebc631d87b1f20714f5465aa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\8a0eb3fbebc631d87b1f20714f5465aa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\a0f2392564654e51c930faecacd5b0e6\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\a0f2392564654e51c930faecacd5b0e6\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\shubh\.gradle\caches\8.9\transforms\bf323e32c6a8254dbab61c0675b3f0a4\transformed\core-common-2.0.3\AndroidManifest.xml:11:5-19:19
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\shubh\.gradle\caches\8.9\transforms\bf323e32c6a8254dbab61c0675b3f0a4\transformed\core-common-2.0.3\AndroidManifest.xml:11:5-19:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:64:9-35
+	android:label
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:62:9-41
+	android:hardwareAccelerated
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:66:9-43
+	android:roundIcon
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:63:9-54
+	android:icon
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:61:9-43
+	android:allowBackup
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:60:9-36
+	android:theme
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:65:9-53
+	android:networkSecurityConfig
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:67:9-69
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:59:9-34
+uses-native-library
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:69:9-90
+	android:required
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:69:63-87
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:69:30-62
+activity#com.jarvis.assistant.license.LicenseGateActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:73:9-82:20
+	android:launchMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:76:13-43
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:75:13-36
+	android:theme
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:77:13-51
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:74:13-56
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:78:13-81:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:79:17-69
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:79:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:80:17-77
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:80:27-74
+activity#com.jarvis.assistant.license.LoginActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:83:9-87:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:87:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:85:13-37
+	android:theme
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:86:13-51
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:84:13-50
+activity#com.jarvis.assistant.license.LicenseKeyActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:88:9-92:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:92:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:90:13-37
+	android:theme
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:91:13-51
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:89:13-55
+activity#com.jarvis.assistant.ui.home.MainActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:94:9-98:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:98:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:96:13-36
+	android:configChanges
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:97:13-91
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:95:13-49
+activity#com.jarvis.assistant.ui.clipboard.SmartClipboardActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:99:9-103:58
+	android:launchMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:102:13-43
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:103:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:101:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:100:13-64
+activity#com.jarvis.assistant.ui.files.FileAnalysisActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:104:9-107:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:107:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:106:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:105:13-58
+activity#com.jarvis.assistant.ui.settings.SmartClipboardSettingsActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:108:9-111:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:111:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:110:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:109:13-71
+activity#com.jarvis.assistant.voice.LockScreenActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:113:9-120:65
+	android:turnScreenOn
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:119:13-40
+	android:excludeFromRecents
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:116:13-46
+	android:showWhenLocked
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:118:13-42
+	android:launchMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:117:13-43
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:115:13-37
+	android:theme
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:120:13-62
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:114:13-53
+activity#com.jarvis.assistant.ui.settings.TimeManagerActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:122:9-125:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:125:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:124:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:123:13-60
+activity#com.jarvis.assistant.ui.settings.TaskPlannerActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:126:9-129:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:129:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:128:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:127:13-60
+activity#com.jarvis.assistant.ui.settings.SettingsActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:131:9-135:58
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:134:13-49
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:135:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:133:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:132:13-57
+activity#com.jarvis.assistant.ui.security.AppSecurityActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:137:9-141:58
+	android:excludeFromRecents
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:140:13-46
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:141:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:139:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:138:13-60
+activity#com.jarvis.assistant.ui.memory.MemoryActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:143:9-147:58
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:146:13-49
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:147:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:145:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:144:13-53
+activity#com.jarvis.assistant.ui.wordsearch.WordSearchActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:148:9-152:58
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:151:13-49
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:152:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:150:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:149:13-61
+activity#com.jarvis.assistant.ui.agent.CloudAgentTaskActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:153:9-156:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:156:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:155:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:154:13-60
+activity#com.jarvis.assistant.ui.device.AndroidDeviceActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:157:9-160:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:160:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:159:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:158:13-60
+activity#com.jarvis.assistant.ui.voice.VoiceEnrollmentActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:162:9-166:58
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:165:13-49
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:166:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:164:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:163:13-61
+activity#com.jarvis.assistant.ui.voice.SpeakerProfilesActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:168:9-171:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:171:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:170:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:169:13-61
+activity#com.jarvis.assistant.ui.settings.ApiConnectionActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:173:9-177:58
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:176:13-49
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:177:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:175:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:174:13-62
+activity#com.jarvis.assistant.ui.settings.GemmaModelActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:179:9-183:58
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:182:13-49
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:183:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:181:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:180:13-59
+activity#com.jarvis.assistant.ui.settings.PersonaActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:185:9-189:58
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:188:13-49
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:189:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:187:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:186:13-56
+activity#com.jarvis.assistant.ui.settings.VoiceOutputSettingsActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:191:9-194:52
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:194:13-49
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:193:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:192:13-68
+activity#com.jarvis.assistant.ui.permission.PermissionActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:196:9-200:58
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:199:13-49
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:200:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:198:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:197:13-61
+activity#com.jarvis.assistant.ui.integrations.AdvancedIntegrationsActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:201:9-205:58
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:204:13-49
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:205:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:203:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:202:13-73
+activity#com.jarvis.assistant.ui.integrations.BatteryHealthActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:206:9-210:58
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:209:13-49
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:210:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:208:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:207:13-66
+activity#com.jarvis.assistant.ui.news.NewsBriefingActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:211:9-215:58
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:214:13-49
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:215:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:213:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:212:13-57
+activity#com.jarvis.assistant.ui.settings.OverlayAvatarActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:217:9-220:52
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:220:13-49
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:219:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:218:13-62
+activity#com.jarvis.assistant.ui.settings.PrivacyShieldActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:222:9-226:58
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:225:13-49
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:226:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:224:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:223:13-62
+activity#com.jarvis.assistant.ui.settings.HandsFreeActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:228:9-232:58
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:231:13-49
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:232:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:230:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:229:13-58
+activity#com.jarvis.assistant.ui.settings.AutoReplySettingsActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:234:9-236:40
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:236:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:235:13-66
+activity#com.jarvis.assistant.ui.settings.ContactReplyProfilesActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:237:9-239:40
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:239:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:238:13-69
+activity#com.jarvis.assistant.ui.settings.MeetingModeActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:240:9-242:40
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:242:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:241:13-60
+receiver#com.jarvis.assistant.meeting.MeetingModeEndReceiver
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:243:9-245:40
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:245:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:244:13-59
+activity#com.jarvis.assistant.ui.settings.HopeLocationActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:246:9-249:52
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:249:13-49
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:248:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:247:13-61
+activity#com.jarvis.assistant.ui.settings.NotificationInboxActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:251:9-254:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:254:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:253:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:252:13-66
+activity#com.jarvis.assistant.ui.settings.NotificationAppsActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:256:9-259:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:259:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:258:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:257:13-65
+activity#com.jarvis.assistant.ui.settings.IncomingCallSettingsActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:261:9-264:52
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:264:13-49
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:263:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:262:13-69
+activity#com.jarvis.assistant.telephony.PhoneSetupActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:266:9-269:52
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:269:13-49
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:268:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:267:13-57
+activity#com.jarvis.assistant.telephony.HopeDialerActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:271:9-287:20
+	android:launchMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:274:13-43
+	android:windowSoftInputMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:275:13-55
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:273:13-36
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:272:13-57
+intent-filter#action:name:android.intent.action.DIAL+category:name:android.intent.category.DEFAULT
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:276:13-279:29
+action#android.intent.action.DIAL
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:277:17-69
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:277:25-66
+category#android.intent.category.DEFAULT
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:278:17-76
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:278:27-73
+intent-filter#action:name:android.intent.action.DIAL+action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:scheme:tel
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:280:13-286:29
+action#android.intent.action.VIEW
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:282:17-69
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:282:25-66
+category#android.intent.category.BROWSABLE
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:284:17-78
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:284:27-75
+data
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:285:17-46
+	android:scheme
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:285:23-43
+activity#com.jarvis.assistant.telephony.IncomingCallActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:289:9-293:52
+	android:screenOrientation
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:293:13-49
+	android:launchMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:292:13-43
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:291:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:290:13-59
+service#com.jarvis.assistant.background.JarvisConversationService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:295:9-299:104
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:297:13-37
+	android:stopWithTask
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:298:13-41
+	android:foregroundServiceType
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:299:13-101
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:296:13-65
+service#com.jarvis.assistant.voice.HopeVoiceInteractionService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:301:9-312:19
+	android:label
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:303:13-45
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:305:13-36
+	android:permission
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:304:13-75
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:302:13-62
+intent-filter#action:name:android.service.voice.VoiceInteractionService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:306:13-308:29
+action#android.service.voice.VoiceInteractionService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:307:17-88
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:307:25-85
+meta-data#android.voice_interaction
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:309:13-311:74
+	android:resource
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:311:17-71
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:310:17-57
+activity#com.jarvis.assistant.voice.HopeAssistActivity
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:315:9-332:20
+	android:label
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:319:13-45
+	android:excludeFromRecents
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:317:13-46
+	android:showWhenLocked
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:321:13-42
+	android:launchMode
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:320:13-44
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:318:13-36
+	android:theme
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:323:13-72
+	android:taskAffinity
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:322:13-36
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:316:13-53
+intent-filter#action:name:android.intent.action.ASSIST+category:name:android.intent.category.DEFAULT
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:324:13-327:29
+action#android.intent.action.ASSIST
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:325:17-71
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:325:25-68
+intent-filter#action:name:android.intent.action.VOICE_COMMAND+category:name:android.intent.category.DEFAULT
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:328:13-331:29
+action#android.intent.action.VOICE_COMMAND
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:329:17-78
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:329:25-75
+service#com.jarvis.assistant.voice.HopeRecognitionService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:334:9-336:40
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:336:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:335:13-57
+service#com.jarvis.assistant.voice.HopeVoiceInteractionSessionService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:338:9-346:19
+	android:label
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:340:13-45
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:342:13-36
+	android:permission
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:341:13-75
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:339:13-69
+intent-filter#action:name:android.service.voice.VoiceInteractionSessionService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:343:13-345:29
+action#android.service.voice.VoiceInteractionSessionService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:344:17-95
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:344:25-92
+receiver#com.jarvis.assistant.autoreply.AutoReplyActionReceiver
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:348:9-350:40
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:350:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:349:13-62
+receiver#com.jarvis.assistant.telephony.HopeCallActionReceiver
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:352:9-354:40
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:354:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:353:13-61
+receiver#com.jarvis.assistant.reminder.ReminderRescheduleReceiver
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:356:9-366:20
+	android:enabled
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:358:13-35
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:359:13-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:357:13-64
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.DATE_CHANGED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:360:13-365:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:361:17-79
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:361:25-76
+action#android.intent.action.TIME_SET
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:362:17-73
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:362:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:363:17-81
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:363:25-78
+action#android.intent.action.DATE_CHANGED
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:364:17-77
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:364:25-74
+service#com.jarvis.assistant.telephony.HopeInCallService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:368:9-378:19
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:371:13-36
+	android:permission
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:370:13-72
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:369:13-56
+meta-data#android.telecom.IN_CALL_SERVICE_UI
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:372:13-374:40
+	android:value
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:374:17-37
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:373:17-66
+intent-filter#action:name:android.telecom.InCallService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:375:13-377:29
+action#android.telecom.InCallService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:376:17-72
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:376:25-69
+service#com.jarvis.assistant.automation.accessibility.JarvisAccessibilityService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:380:9-390:19
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:383:13-36
+	android:permission
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:382:13-79
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:381:13-80
+intent-filter#action:name:android.accessibilityservice.AccessibilityService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:384:13-386:29
+action#android.accessibilityservice.AccessibilityService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:385:17-92
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:385:25-89
+meta-data#android.accessibilityservice
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:387:13-389:72
+	android:resource
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:389:17-69
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:388:17-60
+service#com.jarvis.assistant.autoreply.HopeNotificationListenerService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:392:9-400:19
+	android:label
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:394:13-45
+	android:exported
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:396:13-36
+	android:permission
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:395:13-87
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:393:13-70
+intent-filter#action:name:android.service.notification.NotificationListenerService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:397:13-399:29
+action#android.service.notification.NotificationListenerService
+ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:398:17-99
+	android:name
+		ADDED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml:398:25-96
+uses-sdk
+INJECTED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.7.2] C:\Users\shubh\.gradle\caches\8.9\transforms\98627e5d441ff63fd40c94e443afc6ae\transformed\viewbinding-8.7.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.7.2] C:\Users\shubh\.gradle\caches\8.9\transforms\98627e5d441ff63fd40c94e443afc6ae\transformed\viewbinding-8.7.2\AndroidManifest.xml:5:5-44
+MERGED from [:shared-core] C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\dist\gradle-build-output\_shared-core\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [:shared-core] C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\dist\gradle-build-output\_shared-core\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\shubh\.gradle\caches\8.9\transforms\9be8f65c453b4cabceb8c4b3a1995a49\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\shubh\.gradle\caches\8.9\transforms\9be8f65c453b4cabceb8c4b3a1995a49\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\shubh\.gradle\caches\8.9\transforms\7f543b931881d2fb3d4949b41f430ae5\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\shubh\.gradle\caches\8.9\transforms\7f543b931881d2fb3d4949b41f430ae5\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.biometric:biometric:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\cacb60e40df68c79113cbf430c1ee668\transformed\biometric-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.biometric:biometric:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\cacb60e40df68c79113cbf430c1ee668\transformed\biometric-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\shubh\.gradle\caches\8.9\transforms\9afc3ba98f258a00e1c7b77bd31d0278\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\shubh\.gradle\caches\8.9\transforms\9afc3ba98f258a00e1c7b77bd31d0278\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\shubh\.gradle\caches\8.9\transforms\3f819f131107c1d9e383065965e6942d\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\shubh\.gradle\caches\8.9\transforms\3f819f131107c1d9e383065965e6942d\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:21:5-23:151
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\shubh\.gradle\caches\8.9\transforms\1edd64e594ba75b377fb98b9352d5101\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\shubh\.gradle\caches\8.9\transforms\1edd64e594ba75b377fb98b9352d5101\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\shubh\.gradle\caches\8.9\transforms\ae9a015d3ba981005c47571be7928a9d\transformed\viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\shubh\.gradle\caches\8.9\transforms\ae9a015d3ba981005c47571be7928a9d\transformed\viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\0a66b11aadcf5d81ebe3e5dc3904add0\transformed\googleid-1.1.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\0a66b11aadcf5d81ebe3e5dc3904add0\transformed\googleid-1.1.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\860fb92c296f3ddeacf1247b369cf27b\transformed\credentials-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\860fb92c296f3ddeacf1247b369cf27b\transformed\credentials-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\17f5c8aa635e5625d0ec73df2ed6c57c\transformed\play-services-fido-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\17f5c8aa635e5625d0ec73df2ed6c57c\transformed\play-services-fido-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\shubh\.gradle\caches\8.9\transforms\ed38e8eaacad832c0558e626e6082149\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\shubh\.gradle\caches\8.9\transforms\ed38e8eaacad832c0558e626e6082149\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c10d773cfa458dcda6a616c7306b7a98\transformed\recaptcha-18.5.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c10d773cfa458dcda6a616c7306b7a98\transformed\recaptcha-18.5.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\b563e59aaa4a5def8ff1bc912ba40816\transformed\integrity-1.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\b563e59aaa4a5def8ff1bc912ba40816\transformed\integrity-1.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a9b00e25b767963291fd66f9c2d2462e\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a9b00e25b767963291fd66f9c2d2462e\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\173ea29283721469dee09c138c9a3b2c\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\173ea29283721469dee09c138c9a3b2c\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\305318790e01671d80a16f58196b9981\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\305318790e01671d80a16f58196b9981\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] C:\Users\shubh\.gradle\caches\8.9\transforms\88b785f47919f496304965efade7f9c9\transformed\play-services-auth-base-18.0.10\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] C:\Users\shubh\.gradle\caches\8.9\transforms\88b785f47919f496304965efade7f9c9\transformed\play-services-auth-base-18.0.10\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ad4a0bcb4d650bc925ea0df39a30a5f7\transformed\play-services-base-18.3.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ad4a0bcb4d650bc925ea0df39a30a5f7\transformed\play-services-base-18.3.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\08392e5626f6315fc1f9c815bb596b4e\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\08392e5626f6315fc1f9c815bb596b4e\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a886aadd81d2ece333f1ee88d9d1d3ff\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a886aadd81d2ece333f1ee88d9d1d3ff\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.webkit:webkit:1.12.0] C:\Users\shubh\.gradle\caches\8.9\transforms\da3521426279907cbac89bbad647be58\transformed\webkit-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.webkit:webkit:1.12.0] C:\Users\shubh\.gradle\caches\8.9\transforms\da3521426279907cbac89bbad647be58\transformed\webkit-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\16bc5478216a0a50e47a0aac6e09e7f6\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\16bc5478216a0a50e47a0aac6e09e7f6\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\8eab60ebbaccd34b94f5506b90d39fd3\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\8eab60ebbaccd34b94f5506b90d39fd3\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\shubh\.gradle\caches\8.9\transforms\f1b5c28d808ada4cce7b11e1006297a1\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\shubh\.gradle\caches\8.9\transforms\f1b5c28d808ada4cce7b11e1006297a1\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c0594ea19adc882e327e6c919ee42462\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c0594ea19adc882e327e6c919ee42462\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\6a13e7a91f6b7c699e1ae0c05862ba68\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\6a13e7a91f6b7c699e1ae0c05862ba68\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\8c1c03e84fc23590d45246eb1a051584\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\8c1c03e84fc23590d45246eb1a051584\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.work:work-runtime-ktx:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\38104a15116ac62610a4db6c1d4c95d3\transformed\work-runtime-ktx-2.9.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\38104a15116ac62610a4db6c1d4c95d3\transformed\work-runtime-ktx-2.9.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\shubh\.gradle\caches\8.9\transforms\dad3a58ce9a2f4feb6280a124aab3826\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\shubh\.gradle\caches\8.9\transforms\dad3a58ce9a2f4feb6280a124aab3826\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\501368240c3794bb6e8f67d0d9a04551\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\501368240c3794bb6e8f67d0d9a04551\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\bfb80bcb1d90377ce5c8901a80b27353\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\bfb80bcb1d90377ce5c8901a80b27353\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\558514c98f33b93d8cf52b49e46ae3b9\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\558514c98f33b93d8cf52b49e46ae3b9\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\bd98020d3374b0ddb3c14798c2ff335b\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\bd98020d3374b0ddb3c14798c2ff335b\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\shubh\.gradle\caches\8.9\transforms\14908197862aec339014aebbdb00da2c\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\shubh\.gradle\caches\8.9\transforms\14908197862aec339014aebbdb00da2c\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\shubh\.gradle\caches\8.9\transforms\342ff11a6faca04256bed9fb6bc84da1\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\shubh\.gradle\caches\8.9\transforms\342ff11a6faca04256bed9fb6bc84da1\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\8b6242fd8d2a1f4e944d0aeab77082ef\transformed\lifecycle-service-2.8.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\8b6242fd8d2a1f4e944d0aeab77082ef\transformed\lifecycle-service-2.8.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\e2b3b6c4d5cfe5420b3a3e642f0661b1\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\e2b3b6c4d5cfe5420b3a3e642f0661b1\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\c172544edc8509796b4b0c0236da24bf\transformed\lifecycle-viewmodel-2.8.6\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\c172544edc8509796b4b0c0236da24bf\transformed\lifecycle-viewmodel-2.8.6\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\4d5c14a4733210cc6997b7c34f9e4b3c\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\4d5c14a4733210cc6997b7c34f9e4b3c\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\6c86a52427466d602e4f599d86f86ae5\transformed\lifecycle-viewmodel-savedstate-2.8.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\6c86a52427466d602e4f599d86f86ae5\transformed\lifecycle-viewmodel-savedstate-2.8.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\adcfc0f84c0bfd498f2b37a27f452477\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\adcfc0f84c0bfd498f2b37a27f452477\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\34cd72f2e7cf55e1e717887aafc1afdb\transformed\lifecycle-livedata-core-2.8.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\34cd72f2e7cf55e1e717887aafc1afdb\transformed\lifecycle-livedata-core-2.8.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\0fa7373e2483b0a8d7a70dc7e58e3912\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\0fa7373e2483b0a8d7a70dc7e58e3912\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\62ae7716b90d53b3f6aa72b033ab9f7c\transformed\lifecycle-livedata-core-ktx-2.8.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\62ae7716b90d53b3f6aa72b033ab9f7c\transformed\lifecycle-livedata-core-ktx-2.8.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\f3ef60420b2c5bdc42000cc75c1a14ea\transformed\lifecycle-livedata-2.8.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\f3ef60420b2c5bdc42000cc75c1a14ea\transformed\lifecycle-livedata-2.8.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\1bcd4eb91f8ca2466ebc1a66b832f17c\transformed\lifecycle-livedata-ktx-2.8.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\1bcd4eb91f8ca2466ebc1a66b832f17c\transformed\lifecycle-livedata-ktx-2.8.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\f0a147ac952ebf0323bf53a0d89fb0b8\transformed\lifecycle-viewmodel-ktx-2.8.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\f0a147ac952ebf0323bf53a0d89fb0b8\transformed\lifecycle-viewmodel-ktx-2.8.6\AndroidManifest.xml:5:5-44
+MERGED from [com.google.ai.edge.litertlm:litertlm-android:0.16.1] C:\Users\shubh\.gradle\caches\8.9\transforms\3e5cabd0d60261f7c9af0c8cf2ab8e5b\transformed\litertlm-android-0.16.1\AndroidManifest.xml:4:5-44
+MERGED from [com.google.ai.edge.litertlm:litertlm-android:0.16.1] C:\Users\shubh\.gradle\caches\8.9\transforms\3e5cabd0d60261f7c9af0c8cf2ab8e5b\transformed\litertlm-android-0.16.1\AndroidManifest.xml:4:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\shubh\.gradle\caches\8.9\transforms\4f286e904f17544635299c9318bb885c\transformed\room-runtime\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\shubh\.gradle\caches\8.9\transforms\4f286e904f17544635299c9318bb885c\transformed\room-runtime\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.8.5] C:\Users\shubh\.gradle\caches\8.9\transforms\ebc943fb7d110875c47ca1863f74f961\transformed\room-ktx-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.8.5] C:\Users\shubh\.gradle\caches\8.9\transforms\ebc943fb7d110875c47ca1863f74f961\transformed\room-ktx-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\shubh\.gradle\caches\8.9\transforms\bbd30c97d8784ccab0f6bed18684111f\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\shubh\.gradle\caches\8.9\transforms\bbd30c97d8784ccab0f6bed18684111f\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\shubh\.gradle\caches\8.9\transforms\1cc6b435bdcda8bd9b6799890a69f41b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\shubh\.gradle\caches\8.9\transforms\1cc6b435bdcda8bd9b6799890a69f41b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.5.7] C:\Users\shubh\.gradle\caches\8.9\transforms\b0a2fba1498c020c8d619ded0a9d0cc7\transformed\fragment-1.5.7\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.7] C:\Users\shubh\.gradle\caches\8.9\transforms\b0a2fba1498c020c8d619ded0a9d0cc7\transformed\fragment-1.5.7\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\shubh\.gradle\caches\8.9\transforms\8dacc83f1dd243c0f0775d971b9ae064\transformed\activity-1.9.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\shubh\.gradle\caches\8.9\transforms\8dacc83f1dd243c0f0775d971b9ae064\transformed\activity-1.9.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\shubh\.gradle\caches\8.9\transforms\bc45ba421ff82e0c24e51f0afdbe2027\transformed\activity-ktx-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\shubh\.gradle\caches\8.9\transforms\bc45ba421ff82e0c24e51f0afdbe2027\transformed\activity-ktx-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\607cc7aedd045c28fa7ff401935c1955\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\607cc7aedd045c28fa7ff401935c1955\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f95cd52ae72e87224d7338bd2ac98d50\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f95cd52ae72e87224d7338bd2ac98d50\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] C:\Users\shubh\.gradle\caches\8.9\transforms\483132d83f6b63ad6243594e3f1670fc\transformed\annotation-experimental-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] C:\Users\shubh\.gradle\caches\8.9\transforms\483132d83f6b63ad6243594e3f1670fc\transformed\annotation-experimental-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\shubh\.gradle\caches\8.9\transforms\a0ef8ec0a9c5d704a16cc076d9da0b33\transformed\security-crypto-1.1.0-alpha06\AndroidManifest.xml:20:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\shubh\.gradle\caches\8.9\transforms\a0ef8ec0a9c5d704a16cc076d9da0b33\transformed\security-crypto-1.1.0-alpha06\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a50c9cb153bedf78ee6c092ac193acaa\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a50c9cb153bedf78ee6c092ac193acaa\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\82585fc8b83c59ce291e216e4aab3043\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\82585fc8b83c59ce291e216e4aab3043\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\7caad7447003ab3c6c29c528fadf7ddd\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\7caad7447003ab3c6c29c528fadf7ddd\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ba2143e88a47a140d0feff1ce178bf8f\transformed\firebase-components-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ba2143e88a47a140d0feff1ce178bf8f\transformed\firebase-components-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\0342f8f11de4296cd318d0b0a0916610\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\0342f8f11de4296cd318d0b0a0916610\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\8a0eb3fbebc631d87b1f20714f5465aa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\8a0eb3fbebc631d87b1f20714f5465aa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\a0f2392564654e51c930faecacd5b0e6\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\a0f2392564654e51c930faecacd5b0e6\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\shubh\.gradle\caches\8.9\transforms\1869dc512cc6defdceb41d90384fe636\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\shubh\.gradle\caches\8.9\transforms\1869dc512cc6defdceb41d90384fe636\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\0dff17b843c4adb0ed185b1fd8f36634\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\0dff17b843c4adb0ed185b1fd8f36634\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\5f5db5655298b1450d4d7e629c92c659\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\5f5db5655298b1450d4d7e629c92c659\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\187f75e71a89aa323fa748888b2f4c81\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\187f75e71a89aa323fa748888b2f4c81\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] C:\Users\shubh\.gradle\caches\8.9\transforms\346a474b0da54227e8de1bef372aa323\transformed\sqlite\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] C:\Users\shubh\.gradle\caches\8.9\transforms\346a474b0da54227e8de1bef372aa323\transformed\sqlite\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] C:\Users\shubh\.gradle\caches\8.9\transforms\9df29ddc79ac465e04bdcb143ef5fc0b\transformed\sqlite-framework\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] C:\Users\shubh\.gradle\caches\8.9\transforms\9df29ddc79ac465e04bdcb143ef5fc0b\transformed\sqlite-framework\AndroidManifest.xml:20:5-44
+MERGED from [net.java.dev.jna:jna:5.13.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ce2ef775b74e00f3a0c5512e59bf8e03\transformed\jna-5.13.0\AndroidManifest.xml:7:5-47
+MERGED from [net.java.dev.jna:jna:5.13.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ce2ef775b74e00f3a0c5512e59bf8e03\transformed\jna-5.13.0\AndroidManifest.xml:7:5-47
+MERGED from [com.alphacephei:vosk-android:0.3.75] C:\Users\shubh\.gradle\caches\8.9\transforms\9cba57331f518fe7653fc02bd396483c\transformed\vosk-android-0.3.75\AndroidManifest.xml:5:5-44
+MERGED from [com.alphacephei:vosk-android:0.3.75] C:\Users\shubh\.gradle\caches\8.9\transforms\9cba57331f518fe7653fc02bd396483c\transformed\vosk-android-0.3.75\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\shubh\.gradle\caches\8.9\transforms\bf323e32c6a8254dbab61c0675b3f0a4\transformed\core-common-2.0.3\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\shubh\.gradle\caches\8.9\transforms\bf323e32c6a8254dbab61c0675b3f0a4\transformed\core-common-2.0.3\AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml
+		MERGED from C:\Users\shubh\OneDrive\Desktop\HOPE Android\HOPE AI NEW\Part 7\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.USE_BIOMETRIC
+ADDED from [androidx.biometric:biometric:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\cacb60e40df68c79113cbf430c1ee668\transformed\biometric-1.1.0\AndroidManifest.xml:24:5-72
+	android:name
+		ADDED from [androidx.biometric:biometric:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\cacb60e40df68c79113cbf430c1ee668\transformed\biometric-1.1.0\AndroidManifest.xml:24:22-69
+uses-permission#android.permission.USE_FINGERPRINT
+ADDED from [androidx.biometric:biometric:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\cacb60e40df68c79113cbf430c1ee668\transformed\biometric-1.1.0\AndroidManifest.xml:27:5-74
+	android:name
+		ADDED from [androidx.biometric:biometric:1.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\cacb60e40df68c79113cbf430c1ee668\transformed\biometric-1.1.0\AndroidManifest.xml:27:22-71
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:35:13-45:29
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:53:13-63:29
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\305318790e01671d80a16f58196b9981\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\305318790e01671d80a16f58196b9981\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:68:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:67:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c880f478337eebe4bb4ff0ab8387b2b3\transformed\firebase-auth-23.1.0\AndroidManifest.xml:70:17-109
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\27c652b830c030d576c8ff769b44837e\transformed\credentials-play-services-auth-1.3.0\AndroidManifest.xml:35:13-76
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:21.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f5fa0390931f8e9661d5ab76e30abdab\transformed\play-services-auth-21.1.1\AndroidManifest.xml:34:13-89
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c10d773cfa458dcda6a616c7306b7a98\transformed\recaptcha-18.5.1\AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c10d773cfa458dcda6a616c7306b7a98\transformed\recaptcha-18.5.1\AndroidManifest.xml:9:22-95
+meta-data#com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar
+ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\305318790e01671d80a16f58196b9981\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\305318790e01671d80a16f58196b9981\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\305318790e01671d80a16f58196b9981\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\shubh\.gradle\caches\8.9\transforms\c337c5974a3038ba82a60a03528024da\transformed\firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ad4a0bcb4d650bc925ea0df39a30a5f7\transformed\play-services-base-18.3.0\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ad4a0bcb4d650bc925ea0df39a30a5f7\transformed\play-services-base-18.3.0\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ad4a0bcb4d650bc925ea0df39a30a5f7\transformed\play-services-base-18.3.0\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\ad4a0bcb4d650bc925ea0df39a30a5f7\transformed\play-services-base-18.3.0\AndroidManifest.xml:20:19-85
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a886aadd81d2ece333f1ee88d9d1d3ff\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\adcfc0f84c0bfd498f2b37a27f452477\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\adcfc0f84c0bfd498f2b37a27f452477\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\a0f2392564654e51c930faecacd5b0e6\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\shubh\.gradle\caches\8.9\transforms\a0f2392564654e51c930faecacd5b0e6\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a886aadd81d2ece333f1ee88d9d1d3ff\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a886aadd81d2ece333f1ee88d9d1d3ff\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a886aadd81d2ece333f1ee88d9d1d3ff\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a886aadd81d2ece333f1ee88d9d1d3ff\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a886aadd81d2ece333f1ee88d9d1d3ff\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a886aadd81d2ece333f1ee88d9d1d3ff\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\shubh\.gradle\caches\8.9\transforms\a886aadd81d2ece333f1ee88d9d1d3ff\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:34:13-36:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:36:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:35:17-68
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:39:9-45:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:42:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:43:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:44:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:45:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:41:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:40:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:46:9-52:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:49:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:50:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:51:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:52:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:48:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:47:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:53:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:56:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:57:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:58:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:55:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:54:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:116:13-120:29
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] C:\Users\shubh\.gradle\caches\8.9\transforms\5da808744d487b0ad343fb692d0d5fd2\transformed\work-runtime-2.9.1\AndroidManifest.xml:140:25-85
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+permission#com.jarvis.assistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+uses-permission#com.jarvis.assistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\shubh\.gradle\caches\8.9\transforms\f3602349ad34490a556362d59a590c3e\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\adcfc0f84c0bfd498f2b37a27f452477\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\adcfc0f84c0bfd498f2b37a27f452477\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\shubh\.gradle\caches\8.9\transforms\adcfc0f84c0bfd498f2b37a27f452477\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:30:17-78
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\shubh\.gradle\caches\8.9\transforms\4f286e904f17544635299c9318bb885c\transformed\room-runtime\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\shubh\.gradle\caches\8.9\transforms\4f286e904f17544635299c9318bb885c\transformed\room-runtime\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\shubh\.gradle\caches\8.9\transforms\4f286e904f17544635299c9318bb885c\transformed\room-runtime\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\shubh\.gradle\caches\8.9\transforms\4f286e904f17544635299c9318bb885c\transformed\room-runtime\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\shubh\.gradle\caches\8.9\transforms\4f286e904f17544635299c9318bb885c\transformed\room-runtime\AndroidManifest.xml:25:13-74
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\shubh\.gradle\caches\8.9\transforms\1cc6b435bdcda8bd9b6799890a69f41b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\shubh\.gradle\caches\8.9\transforms\1cc6b435bdcda8bd9b6799890a69f41b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\shubh\.gradle\caches\8.9\transforms\1cc6b435bdcda8bd9b6799890a69f41b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\shubh\.gradle\caches\8.9\transforms\c8cadc024f54e92aec85129eeeb04fc1\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+activity#com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\shubh\.gradle\caches\8.9\transforms\bf323e32c6a8254dbab61c0675b3f0a4\transformed\core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+	android:stateNotNeeded
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\shubh\.gradle\caches\8.9\transforms\bf323e32c6a8254dbab61c0675b3f0a4\transformed\core-common-2.0.3\AndroidManifest.xml:17:13-42
+	android:exported
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\shubh\.gradle\caches\8.9\transforms\bf323e32c6a8254dbab61c0675b3f0a4\transformed\core-common-2.0.3\AndroidManifest.xml:16:13-37
+	android:theme
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\shubh\.gradle\caches\8.9\transforms\bf323e32c6a8254dbab61c0675b3f0a4\transformed\core-common-2.0.3\AndroidManifest.xml:18:13-62
+	android:name
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\shubh\.gradle\caches\8.9\transforms\bf323e32c6a8254dbab61c0675b3f0a4\transformed\core-common-2.0.3\AndroidManifest.xml:15:13-93
