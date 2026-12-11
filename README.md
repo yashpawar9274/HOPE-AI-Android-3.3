@@ -249,6 +249,4 @@ The debug APK is written to `app\build\outputs\apk\debug\app-debug.apk`. It is n
 <p align="center">
   Made for Android with Kotlin and HOPE.
 </p>
-#   H O P E - A I - A n d r o i d - 3 . 3  
- #   H O P E - A I - A n d r o i d - 3 . 3  
- 
+#
