@@ -20,6 +20,7 @@ import com.jarvis.assistant.JarvisApp
 import com.jarvis.assistant.R
 import com.jarvis.assistant.data.model.GeminiConstants
 import com.jarvis.assistant.databinding.FragmentSettingsBinding
+import com.jarvis.assistant.finance.ui.FinanceActivity
 import com.jarvis.assistant.ui.memory.MemoryActivity
 import com.jarvis.assistant.ui.communication.CommunicationIntelligenceActivity
 import com.jarvis.assistant.ui.integrations.AdvancedIntegrationsActivity
@@ -183,6 +184,10 @@ class SettingsFragment : Fragment() {
 
         binding.rowSmartClipboardSettings.setOnClickListener {
             startActivity(Intent(requireContext(), SmartClipboardSettingsActivity::class.java))
+        }
+
+        binding.rowFinance.setOnClickListener {
+            startActivity(Intent(requireContext(), FinanceActivity::class.java))
         }
 
 

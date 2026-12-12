@@ -8,13 +8,19 @@ import android.os.Looper
 import android.service.notification.NotificationListenerService
 import android.service.notification.StatusBarNotification
 import android.util.Log
+import com.jarvis.assistant.finance.pipeline.PaymentNotificationListener
 import com.jarvis.assistant.license.LicenseManager
 import com.jarvis.assistant.util.HopeSpeech
 import com.jarvis.assistant.voice.AIVoiceOutputManager
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
 import java.util.UUID
 
 class HopeNotificationListenerService : NotificationListenerService() {
     private val mainHandler = Handler(Looper.getMainLooper())
+    private val financeScope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
 
     override fun onCreate() {
         super.onCreate()
@@ -63,6 +69,7 @@ class HopeNotificationListenerService : NotificationListenerService() {
         if (sbn.packageName == packageName) return
         if (!LicenseManager.guardAllows(this)) return
         try {
+            PaymentNotificationListener.process(applicationContext, sbn, financeScope)
             NotificationIntelligenceStore.rememberObservedApp(
                 applicationContext,
                 sbn.packageName,
@@ -155,6 +162,7 @@ class HopeNotificationListenerService : NotificationListenerService() {
     }
 
     override fun onDestroy() {
+        financeScope.cancel()
         try {
             NotificationIntelligenceStore.setListenerConnected(applicationContext, false)
         } catch (error: Exception) {
